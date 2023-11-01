@@ -104,12 +104,13 @@ verborgen voor keyboard users:
 
 **Screen Reader Accessibility**
 
+De VoiceOver begon automatisch elk element voorlezen. De VoiceOver zag ook de verborgen elementen uit de menu, terwijl ze niet geopend waren.
+<img width="1168" alt="image" src="https://github.com/aliceafanasieva/all-human-wcag-audit/assets/66431299/2615fb67-27a9-41d8-a799-f0c213d85300">
 
+De plaatje op achtergrond wordt vertoond als "unlabeled image". 
+<img width="1361" alt="image" src="https://github.com/aliceafanasieva/all-human-wcag-audit/assets/66431299/05533751-5235-4c85-a676-cb8c34da4a84">
 
-
-
-
-
+Om tekst om website voor te lezen moet de user van VoiceOver drukken op de plek waar de tekst staat, anders wordt het niet voorlezen. Op dat manier heeft een blinde gebruiker geen idee waar die op moet drukken en nog steeds blijft veel website content niet zichtbaar. De VoiceOver blijft zelf alleen de menu voor te lezen, kleine tekst in de menu, naam van pagina's, links onderaan de website. 
 
 
 ## Licentie
