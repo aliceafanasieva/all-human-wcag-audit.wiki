@@ -77,6 +77,18 @@ Als een pagina geen `[lang]`-attribuut specificeert, gaat een screen reader erva
 
 Door een geldige BCP 47-taal op te geven, kunnen schermlezers tekst correct aankondigen.
 
+## Handmatige tests uitvoeren
+
+### **Aanpak:**
+
+* Begin met het testen van de website met je keyboard, zoals beschreven in het artikel "How To Do an Accessibility Review - Start with the keyboard"
+* Test de website met een screenreader, zoals beschreven in het artikel "How To Do an Accessibility Review - Try it with a screen reader"
+* Test de interactive elements en headings and landmarks van de website, zoals beschreven in het artikel "How To Do an Accessibility Review"
+* Documenteer je bevindingen in de Wiki
+
+### Resultaat
+
+
 ## Licentie
 
 This project is licensed under the terms of the [MIT license](./LICENSE).
