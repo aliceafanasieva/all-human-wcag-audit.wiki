@@ -88,6 +88,29 @@ Door een geldige BCP 47-taal op te geven, kunnen schermlezers tekst correct aank
 
 ### Resultaat
 
+**Keyboard Accessibility**
+
+De posities van de elementen zijn in de DOM, ze staan in logische volgorde. Interactive elementen waarop de user kan klikken (zoals navigatie links en linktekst) zijn focusseerbaar en beschikken over een focusindicator (een focusring). De elementen zoals headings, tekst en backgroundplaatje zijn niet focusseerbaar. 
+
+De verborgen menu opent volledig alleen door het muis te gebruiken. Dus een aantal onderdelen van de website zoals _Terms of Service_ en _Subscribe to newsletter_  blijven verbogen voor keyboard users. 
+
+Screenshots:
+
+zichtbaar voor keyboard users:
+<img width="1168" alt="image" src="https://github.com/aliceafanasieva/all-human-wcag-audit/assets/66431299/f1ceac17-21e2-4ab2-bac0-fd0ccce61717">
+
+verborgen voor keyboard users:
+<img width="1168" alt="image" src="https://github.com/aliceafanasieva/all-human-wcag-audit/assets/66431299/5571b783-f6c6-480b-8647-56c213e5bf30">
+
+**Screen Reader Accessibility**
+
+
+
+
+
+
+
+
 
 ## Licentie
 
