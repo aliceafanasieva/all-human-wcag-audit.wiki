@@ -1,5 +1,3 @@
-# WCAG Audit 
-
 Opdracht: Doe een WCAG test op een bestaande website en rapporteer daarover.
 
 ## Titel Website
